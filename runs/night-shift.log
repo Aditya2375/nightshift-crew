@@ -126,3 +126,17 @@
 {"time":"2026-12-21T15:59:59.054Z","event":"labels.posted","issue":"7","labels":["type:bug","priority:p0","nightshift:triaged"]}
 {"time":"2026-12-21T15:59:59.055Z","event":"issue.processed","issue":"7","totalProcessed":18}
 {"time":"2026-12-21T15:59:59.055Z","event":"poll.done","poll":9,"issues":24,"totalProcessed":18}
+{"time":"2026-12-21T16:04:59.059Z","event":"poll.started","poll":10}
+2026-12-21T16:04:59.526Z issue #6: Support GitHub Enterprise base URL
+{"time":"2026-12-21T16:04:59.526Z","event":"triage.started","issue":"6"}
+{"time":"2026-12-21T16:04:59.930Z","event":"triage.done","issue":"6","triage":{"type":"bug","priority":"p2","duplicateOf":null,"summary":"API base URL is hardcoded to api.github.com, preventing use of internal GitHub Enterprise Server"}}
+{"time":"2026-12-21T16:05:00.577Z","event":"review.done","issue":"6","review":{"approved":true,"corrected":{"type":"bug","priority":"p2","duplicateOf":null,"summary":"API base URL is hardcoded to api.github.com, preventing use of internal GitHub Enterprise Server"},"reason":"The triage accurately reflects the issue."}}
+{"time":"2026-12-21T16:05:01.944Z","event":"labels.posted","issue":"6","labels":["type:bug","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T16:05:01.944Z","event":"issue.processed","issue":"6","totalProcessed":19}
+2026-12-21T16:05:01.944Z issue #5: Crash when state.json is empty
+{"time":"2026-12-21T16:05:01.944Z","event":"triage.started","issue":"5"}
+{"time":"2026-12-21T16:05:02.383Z","event":"triage.done","issue":"5","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Crash occurs when state.json exists but is empty, causing a JSON parse error and the application exits instead of starting fresh."}}
+{"time":"2026-12-21T16:05:02.833Z","event":"review.done","issue":"5","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Crash occurs when state.json exists but is empty, causing a JSON parse error and the application exits instead of starting fresh."},"reason":"The triage correctly identifies the issue as a bug, assigns an appropriate priority, and summarizes it accurately."}}
+{"time":"2026-12-21T16:05:03.979Z","event":"labels.posted","issue":"5","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-21T16:05:03.980Z","event":"issue.processed","issue":"5","totalProcessed":20}
+{"time":"2026-12-21T16:05:03.980Z","event":"poll.done","poll":10,"issues":24,"totalProcessed":20}

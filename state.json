@@ -1,5 +1,43 @@
 {
   "processed": {
+    "5": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Crash occurs when state.json exists but is empty, causing a JSON parse error and the application exits instead of starting fresh."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Crash occurs when state.json exists but is empty, causing a JSON parse error and the application exits instead of starting fresh."
+        },
+        "reason": "The triage correctly identifies the issue as a bug, assigns an appropriate priority, and summarizes it accurately."
+      },
+      "appliedAt": "2026-12-21T16:05:03.980Z"
+    },
+    "6": {
+      "triage": {
+        "type": "bug",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "API base URL is hardcoded to api.github.com, preventing use of internal GitHub Enterprise Server"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "API base URL is hardcoded to api.github.com, preventing use of internal GitHub Enterprise Server"
+        },
+        "reason": "The triage accurately reflects the issue."
+      },
+      "appliedAt": "2026-12-21T16:05:01.944Z"
+    },
     "7": {
       "triage": {
         "type": "bug",
@@ -343,7 +381,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:59:54.776Z",
+  "lastPollAt": "2026-12-21T16:04:59.059Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -435,6 +473,16 @@
       "issue": "7",
       "action": "processed",
       "at": "2026-12-21T15:59:59.054Z"
+    },
+    {
+      "issue": "6",
+      "action": "processed",
+      "at": "2026-12-21T16:05:01.944Z"
+    },
+    {
+      "issue": "5",
+      "action": "processed",
+      "at": "2026-12-21T16:05:03.980Z"
     }
   ]
 }
