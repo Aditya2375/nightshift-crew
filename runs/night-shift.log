@@ -154,3 +154,17 @@
 {"time":"2026-12-21T16:10:08.742Z","event":"labels.posted","issue":"3","labels":["type:question","priority:p3","nightshift:triaged"]}
 {"time":"2026-12-21T16:10:08.743Z","event":"issue.processed","issue":"3","totalProcessed":22}
 {"time":"2026-12-21T16:10:08.743Z","event":"poll.done","poll":11,"issues":24,"totalProcessed":22}
+{"time":"2026-12-21T16:15:08.747Z","event":"poll.started","poll":12}
+2026-12-21T16:15:09.239Z issue #2: Add dark mode to the report page
+{"time":"2026-12-21T16:15:09.239Z","event":"triage.started","issue":"2"}
+{"time":"2026-12-21T16:15:09.527Z","event":"triage.done","issue":"2","triage":{"type":"feature","priority":"p3","duplicateOf":null,"summary":"Add dark mode to the report page"}}
+{"time":"2026-12-21T16:15:10.097Z","event":"review.done","issue":"2","review":{"approved":true,"corrected":{"type":"feature","priority":"p3","duplicateOf":null,"summary":"Add dark mode to the report page"},"reason":"The triage correctly identifies the issue as a feature with appropriate priority and no duplicates."}}
+{"time":"2026-12-21T16:15:11.124Z","event":"labels.posted","issue":"2","labels":["type:feature","priority:p3","nightshift:triaged"]}
+{"time":"2026-12-21T16:15:11.124Z","event":"issue.processed","issue":"2","totalProcessed":23}
+2026-12-21T16:15:11.124Z issue #1: Login button does nothing on Safari
+{"time":"2026-12-21T16:15:11.124Z","event":"triage.started","issue":"1"}
+{"time":"2026-12-21T16:15:11.410Z","event":"triage.done","issue":"1","triage":{"type":"bug","priority":"p1","duplicateOf":null,"summary":"Login button does nothing on Safari 17, causing a silent promise rejection"}}
+{"time":"2026-12-21T16:15:11.736Z","event":"review.done","issue":"1","review":{"approved":true,"corrected":{"type":"bug","priority":"p1","duplicateOf":null,"summary":"Login button does nothing on Safari 17, causing a silent promise rejection"},"reason":"The triage accurately captures the issue details and severity."}}
+{"time":"2026-12-21T16:15:12.735Z","event":"labels.posted","issue":"1","labels":["type:bug","priority:p1","nightshift:triaged"]}
+{"time":"2026-12-21T16:15:12.735Z","event":"issue.processed","issue":"1","totalProcessed":24}
+{"time":"2026-12-21T16:15:12.735Z","event":"poll.done","poll":12,"issues":24,"totalProcessed":24}

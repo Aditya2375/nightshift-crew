@@ -1,5 +1,43 @@
 {
   "processed": {
+    "1": {
+      "triage": {
+        "type": "bug",
+        "priority": "p1",
+        "duplicateOf": null,
+        "summary": "Login button does nothing on Safari 17, causing a silent promise rejection"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p1",
+          "duplicateOf": null,
+          "summary": "Login button does nothing on Safari 17, causing a silent promise rejection"
+        },
+        "reason": "The triage accurately captures the issue details and severity."
+      },
+      "appliedAt": "2026-12-21T16:15:12.735Z"
+    },
+    "2": {
+      "triage": {
+        "type": "feature",
+        "priority": "p3",
+        "duplicateOf": null,
+        "summary": "Add dark mode to the report page"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "feature",
+          "priority": "p3",
+          "duplicateOf": null,
+          "summary": "Add dark mode to the report page"
+        },
+        "reason": "The triage correctly identifies the issue as a feature with appropriate priority and no duplicates."
+      },
+      "appliedAt": "2026-12-21T16:15:11.124Z"
+    },
     "3": {
       "triage": {
         "type": "question",
@@ -419,7 +457,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T16:10:03.985Z",
+  "lastPollAt": "2026-12-21T16:15:08.747Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -531,6 +569,16 @@
       "issue": "3",
       "action": "processed",
       "at": "2026-12-21T16:10:08.742Z"
+    },
+    {
+      "issue": "2",
+      "action": "processed",
+      "at": "2026-12-21T16:15:11.124Z"
+    },
+    {
+      "issue": "1",
+      "action": "processed",
+      "at": "2026-12-21T16:15:12.735Z"
     }
   ]
 }
