@@ -11,6 +11,8 @@ on:
         description: Seconds between polls for new issues
         required: false
         default: '300'
+  schedule:
+    - cron: '30 14 * * *'
 
 permissions:
   contents: write
@@ -51,8 +53,9 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GITHUB_REPO: ${{ github.repository }}
           OMEGA_MODEL: groq:openai/gpt-oss-20b
-          NIGHTSHIFT_DURATION_MINUTES: ${{ inputs.minutes }}
-          NIGHTSHIFT_POLL_SECONDS: ${{ inputs.poll_seconds }}
+          NIGHTSHIFT_DURATION_MINUTES: ${{ inputs.minutes || '350' }}
+          NIGHTSHIFT_POLL_SECONDS: ${{ inputs.poll_seconds || '300' }}
+          NIGHTSHIFT_MAX_ISSUES_PER_POLL: '2'
           STATE_PATH: state.json
           LOG_PATH: runs/night-shift.log
           REPORT_PATH: runs/morning-report.md
