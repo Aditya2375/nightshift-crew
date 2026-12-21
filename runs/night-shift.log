@@ -98,3 +98,17 @@
 {"time":"2026-12-21T15:49:50.477Z","event":"labels.posted","issue":"11","labels":["type:bug","priority:p0","nightshift:triaged","nightshift:needs-review"]}
 {"time":"2026-12-21T15:49:50.478Z","event":"issue.processed","issue":"11","totalProcessed":14}
 {"time":"2026-12-21T15:49:50.478Z","event":"poll.done","poll":7,"issues":24,"totalProcessed":14}
+{"time":"2026-12-21T15:54:50.482Z","event":"poll.started","poll":8}
+2026-12-21T15:54:50.962Z issue #10: Typo in .env.example
+{"time":"2026-12-21T15:54:50.962Z","event":"triage.started","issue":"10"}
+{"time":"2026-12-21T15:54:51.545Z","event":"triage.done","issue":"10","triage":{"type":"bug","priority":"p3","duplicateOf":null,"summary":"Typo in .env.example: NIGHTSHIFT_POLL_SECONDS spelled incorrectly as NIGHTSHIFT_POLL_SECOND."}}
+{"time":"2026-12-21T15:54:51.855Z","event":"review.done","issue":"10","review":{"approved":true,"corrected":{"type":"bug","priority":"p3","duplicateOf":null,"summary":"Typo in .env.example: NIGHTSHIFT_POLL_SECONDS spelled incorrectly as NIGHTSHIFT_POLL_SECOND."},"reason":"The triage accurately reflects the issue details."}}
+{"time":"2026-12-21T15:54:52.891Z","event":"labels.posted","issue":"10","labels":["type:bug","priority:p3","nightshift:triaged"]}
+{"time":"2026-12-21T15:54:52.892Z","event":"issue.processed","issue":"10","totalProcessed":15}
+2026-12-21T15:54:52.892Z issue #9: Add a dry-run mode
+{"time":"2026-12-21T15:54:52.892Z","event":"triage.started","issue":"9"}
+{"time":"2026-12-21T15:54:53.262Z","event":"triage.done","issue":"9","triage":{"type":"feature","priority":"p3","duplicateOf":null,"summary":"Add a dry-run mode to preview actions without applying labels."}}
+{"time":"2026-12-21T15:54:53.739Z","event":"review.done","issue":"9","review":{"approved":true,"corrected":{"type":"feature","priority":"p3","duplicateOf":null,"summary":"Add a dry-run mode to preview actions without applying labels."},"reason":"Triage accurately reflects the issue's intent."}}
+{"time":"2026-12-21T15:54:54.772Z","event":"labels.posted","issue":"9","labels":["type:feature","priority:p3","nightshift:triaged"]}
+{"time":"2026-12-21T15:54:54.772Z","event":"issue.processed","issue":"9","totalProcessed":16}
+{"time":"2026-12-21T15:54:54.772Z","event":"poll.done","poll":8,"issues":24,"totalProcessed":16}

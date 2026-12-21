@@ -1,5 +1,43 @@
 {
   "processed": {
+    "9": {
+      "triage": {
+        "type": "feature",
+        "priority": "p3",
+        "duplicateOf": null,
+        "summary": "Add a dry-run mode to preview actions without applying labels."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "feature",
+          "priority": "p3",
+          "duplicateOf": null,
+          "summary": "Add a dry-run mode to preview actions without applying labels."
+        },
+        "reason": "Triage accurately reflects the issue's intent."
+      },
+      "appliedAt": "2026-12-21T15:54:54.772Z"
+    },
+    "10": {
+      "triage": {
+        "type": "bug",
+        "priority": "p3",
+        "duplicateOf": null,
+        "summary": "Typo in .env.example: NIGHTSHIFT_POLL_SECONDS spelled incorrectly as NIGHTSHIFT_POLL_SECOND."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p3",
+          "duplicateOf": null,
+          "summary": "Typo in .env.example: NIGHTSHIFT_POLL_SECONDS spelled incorrectly as NIGHTSHIFT_POLL_SECOND."
+        },
+        "reason": "The triage accurately reflects the issue details."
+      },
+      "appliedAt": "2026-12-21T15:54:52.891Z"
+    },
     "11": {
       "triage": {
         "type": "bug",
@@ -267,7 +305,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:49:45.311Z",
+  "lastPollAt": "2026-12-21T15:54:50.482Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -339,6 +377,16 @@
       "issue": "11",
       "action": "processed",
       "at": "2026-12-21T15:49:50.478Z"
+    },
+    {
+      "issue": "10",
+      "action": "processed",
+      "at": "2026-12-21T15:54:52.891Z"
+    },
+    {
+      "issue": "9",
+      "action": "processed",
+      "at": "2026-12-21T15:54:54.772Z"
     }
   ]
 }
