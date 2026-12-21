@@ -33,7 +33,7 @@ async function githubRequest(fetchImpl, token, method, path, body) {
 }
 
 export async function listOpenIssues(fetchImpl, token, repo) {
-  const issues = await githubRequest(fetchImpl, token, "GET", `/repos/${encodeURIComponent(repo)}/issues?state=open&per_page=100`);
+  const issues = await githubRequest(fetchImpl, token, "GET", `/repos/${repo}/issues?state=open&per_page=100`);
   return Array.isArray(issues) ? issues.filter((issue) => !issue.pull_request) : [];
 }
 
@@ -42,7 +42,7 @@ export async function postLabels(fetchImpl, token, repo, number, labels) {
     fetchImpl,
     token,
     "POST",
-    `/repos/${encodeURIComponent(repo)}/issues/${encodeURIComponent(number)}/labels`,
+    `/repos/${repo}/issues/${number}/labels`,
     { labels },
   );
 }
