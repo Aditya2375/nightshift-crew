@@ -112,3 +112,17 @@
 {"time":"2026-12-21T15:54:54.772Z","event":"labels.posted","issue":"9","labels":["type:feature","priority:p3","nightshift:triaged"]}
 {"time":"2026-12-21T15:54:54.772Z","event":"issue.processed","issue":"9","totalProcessed":16}
 {"time":"2026-12-21T15:54:54.772Z","event":"poll.done","poll":8,"issues":24,"totalProcessed":16}
+{"time":"2026-12-21T15:59:54.776Z","event":"poll.started","poll":9}
+2026-12-21T15:59:55.224Z issue #8: Log file grows without bound
+{"time":"2026-12-21T15:59:55.224Z","event":"triage.started","issue":"8"}
+{"time":"2026-12-21T15:59:55.947Z","event":"triage.done","issue":"8","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Log file runs/night-shift.log grows without bound and should be rotated or capped."}}
+{"time":"2026-12-21T15:59:56.261Z","event":"review.done","issue":"8","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Log file runs/night-shift.log grows without bound and should be rotated or capped."},"reason":"The triage accurately captures the issue details."}}
+{"time":"2026-12-21T15:59:57.239Z","event":"labels.posted","issue":"8","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-21T15:59:57.240Z","event":"issue.processed","issue":"8","totalProcessed":17}
+2026-12-21T15:59:57.240Z issue #7: Labels are not created if they do not exist
+{"time":"2026-12-21T15:59:57.240Z","event":"triage.started","issue":"7"}
+{"time":"2026-12-21T15:59:57.545Z","event":"triage.done","issue":"7","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Labels are not created automatically when they don't exist, causing posting to fail on fresh repositories."}}
+{"time":"2026-12-21T15:59:58.026Z","event":"review.done","issue":"7","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Labels are not created automatically when they don't exist, causing posting to fail on fresh repositories."},"reason":"The triage accurately reflects the issue as a bug with appropriate priority and description."}}
+{"time":"2026-12-21T15:59:59.054Z","event":"labels.posted","issue":"7","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-21T15:59:59.055Z","event":"issue.processed","issue":"7","totalProcessed":18}
+{"time":"2026-12-21T15:59:59.055Z","event":"poll.done","poll":9,"issues":24,"totalProcessed":18}

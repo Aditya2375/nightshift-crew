@@ -1,5 +1,43 @@
 {
   "processed": {
+    "7": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Labels are not created automatically when they don't exist, causing posting to fail on fresh repositories."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Labels are not created automatically when they don't exist, causing posting to fail on fresh repositories."
+        },
+        "reason": "The triage accurately reflects the issue as a bug with appropriate priority and description."
+      },
+      "appliedAt": "2026-12-21T15:59:59.054Z"
+    },
+    "8": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Log file runs/night-shift.log grows without bound and should be rotated or capped."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Log file runs/night-shift.log grows without bound and should be rotated or capped."
+        },
+        "reason": "The triage accurately captures the issue details."
+      },
+      "appliedAt": "2026-12-21T15:59:57.239Z"
+    },
     "9": {
       "triage": {
         "type": "feature",
@@ -305,7 +343,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:54:50.482Z",
+  "lastPollAt": "2026-12-21T15:59:54.776Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -387,6 +425,16 @@
       "issue": "9",
       "action": "processed",
       "at": "2026-12-21T15:54:54.772Z"
+    },
+    {
+      "issue": "8",
+      "action": "processed",
+      "at": "2026-12-21T15:59:57.239Z"
+    },
+    {
+      "issue": "7",
+      "action": "processed",
+      "at": "2026-12-21T15:59:59.054Z"
     }
   ]
 }
