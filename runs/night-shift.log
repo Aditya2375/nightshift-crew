@@ -140,3 +140,17 @@
 {"time":"2026-12-21T16:05:03.979Z","event":"labels.posted","issue":"5","labels":["type:bug","priority:p0","nightshift:triaged"]}
 {"time":"2026-12-21T16:05:03.980Z","event":"issue.processed","issue":"5","totalProcessed":20}
 {"time":"2026-12-21T16:05:03.980Z","event":"poll.done","poll":10,"issues":24,"totalProcessed":20}
+{"time":"2026-12-21T16:10:03.985Z","event":"poll.started","poll":11}
+2026-12-21T16:10:04.495Z issue #4: README setup steps are out of date
+{"time":"2026-12-21T16:10:04.495Z","event":"triage.started","issue":"4"}
+{"time":"2026-12-21T16:10:04.877Z","event":"triage.done","issue":"4","triage":{"type":"docs","priority":"p2","duplicateOf":null,"summary":"README still references a non-existent config file; should point to .env.example."}}
+{"time":"2026-12-21T16:10:05.330Z","event":"review.done","issue":"4","review":{"approved":true,"corrected":{"type":"docs","priority":"p2","duplicateOf":null,"summary":"README still references a non-existent config file; should point to .env.example."},"reason":"The triage accurately captures the issue details."}}
+{"time":"2026-12-21T16:10:06.766Z","event":"labels.posted","issue":"4","labels":["type:docs","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T16:10:06.767Z","event":"issue.processed","issue":"4","totalProcessed":21}
+2026-12-21T16:10:06.767Z issue #3: How do I change the poll interval?
+{"time":"2026-12-21T16:10:06.767Z","event":"triage.started","issue":"3"}
+{"time":"2026-12-21T16:10:07.174Z","event":"triage.done","issue":"3","triage":{"type":"question","priority":"p3","duplicateOf":null,"summary":"Ask how to change the poll interval via environment variable."}}
+{"time":"2026-12-21T16:10:07.695Z","event":"review.done","issue":"3","review":{"approved":true,"corrected":{"type":"question","priority":"p3","duplicateOf":null,"summary":"Ask how to change the poll interval via environment variable."},"reason":"Triage accurately reflects the issue as a question about setting a poll interval environment variable."}}
+{"time":"2026-12-21T16:10:08.742Z","event":"labels.posted","issue":"3","labels":["type:question","priority:p3","nightshift:triaged"]}
+{"time":"2026-12-21T16:10:08.743Z","event":"issue.processed","issue":"3","totalProcessed":22}
+{"time":"2026-12-21T16:10:08.743Z","event":"poll.done","poll":11,"issues":24,"totalProcessed":22}

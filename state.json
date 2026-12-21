@@ -1,5 +1,43 @@
 {
   "processed": {
+    "3": {
+      "triage": {
+        "type": "question",
+        "priority": "p3",
+        "duplicateOf": null,
+        "summary": "Ask how to change the poll interval via environment variable."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "question",
+          "priority": "p3",
+          "duplicateOf": null,
+          "summary": "Ask how to change the poll interval via environment variable."
+        },
+        "reason": "Triage accurately reflects the issue as a question about setting a poll interval environment variable."
+      },
+      "appliedAt": "2026-12-21T16:10:08.742Z"
+    },
+    "4": {
+      "triage": {
+        "type": "docs",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "README still references a non-existent config file; should point to .env.example."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "docs",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "README still references a non-existent config file; should point to .env.example."
+        },
+        "reason": "The triage accurately captures the issue details."
+      },
+      "appliedAt": "2026-12-21T16:10:06.766Z"
+    },
     "5": {
       "triage": {
         "type": "bug",
@@ -381,7 +419,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T16:04:59.059Z",
+  "lastPollAt": "2026-12-21T16:10:03.985Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -483,6 +521,16 @@
       "issue": "5",
       "action": "processed",
       "at": "2026-12-21T16:05:03.980Z"
+    },
+    {
+      "issue": "4",
+      "action": "processed",
+      "at": "2026-12-21T16:10:06.766Z"
+    },
+    {
+      "issue": "3",
+      "action": "processed",
+      "at": "2026-12-21T16:10:08.742Z"
     }
   ]
 }
