@@ -70,3 +70,17 @@
 {"time":"2026-12-21T15:39:40.998Z","event":"labels.posted","issue":"15","labels":["type:question","priority:p2","nightshift:triaged"]}
 {"time":"2026-12-21T15:39:40.998Z","event":"issue.processed","issue":"15","totalProcessed":10}
 {"time":"2026-12-21T15:39:40.998Z","event":"poll.done","poll":5,"issues":24,"totalProcessed":10}
+{"time":"2026-12-21T15:44:41.003Z","event":"poll.started","poll":6}
+2026-12-21T15:44:41.490Z issue #14: Windows path separators break the runs directory
+{"time":"2026-12-21T15:44:41.491Z","event":"triage.started","issue":"14"}
+{"time":"2026-12-21T15:44:41.795Z","event":"triage.done","issue":"14","triage":{"type":"bug","priority":"p1","duplicateOf":null,"summary":"Windows path separators break the runs directory and cause report write failures"}}
+{"time":"2026-12-21T15:44:42.278Z","event":"review.done","issue":"14","review":{"approved":true,"corrected":{"type":"bug","priority":"p1","duplicateOf":null,"summary":"Windows path separators break the runs directory and cause report write failures"},"reason":"Issue matches triage description."}}
+{"time":"2026-12-21T15:44:43.274Z","event":"labels.posted","issue":"14","labels":["type:bug","priority:p1","nightshift:triaged"]}
+{"time":"2026-12-21T15:44:43.275Z","event":"issue.processed","issue":"14","totalProcessed":11}
+2026-12-21T15:44:43.275Z issue #13: Morning report should include time spent
+{"time":"2026-12-21T15:44:43.275Z","event":"triage.started","issue":"13"}
+{"time":"2026-12-21T15:44:43.672Z","event":"triage.done","issue":"13","triage":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add time spent metrics to morning reports."}}
+{"time":"2026-12-21T15:44:44.310Z","event":"review.done","issue":"13","review":{"approved":true,"corrected":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add time spent metrics to morning reports."},"reason":"The triage accurately captures the feature request and priority."}}
+{"time":"2026-12-21T15:44:45.306Z","event":"labels.posted","issue":"13","labels":["type:feature","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T15:44:45.307Z","event":"issue.processed","issue":"13","totalProcessed":12}
+{"time":"2026-12-21T15:44:45.307Z","event":"poll.done","poll":6,"issues":24,"totalProcessed":12}
