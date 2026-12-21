@@ -1,0 +1,16 @@
+2026-12-21T15:19:17.596Z Night shift started for Aditya2375/nightshift-crew (350 minutes, poll every 300s)
+{"time":"2026-12-21T15:19:17.596Z","event":"shift.started","repo":"Aditya2375/nightshift-crew","durationMinutes":350,"pollSeconds":300,"startedAt":"2026-12-21T15:19:17.596Z"}
+{"time":"2026-12-21T15:19:17.596Z","event":"poll.started","poll":1}
+2026-12-21T15:19:18.086Z issue #24: Add a --once flag
+{"time":"2026-12-21T15:19:18.086Z","event":"triage.started","issue":"24"}
+{"time":"2026-12-21T15:19:18.476Z","event":"triage.done","issue":"24","triage":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add a --once flag to process current issues once and exit"}}
+{"time":"2026-12-21T15:19:19.157Z","event":"review.done","issue":"24","review":{"approved":true,"corrected":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add a --once flag to process current issues once and exit"},"reason":"The triage accurately captures the issue as a new feature, with a reasonable priority and correct summary."}}
+{"time":"2026-12-21T15:19:20.152Z","event":"labels.posted","issue":"24","labels":["type:feature","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T15:19:20.152Z","event":"issue.processed","issue":"24","totalProcessed":1}
+2026-12-21T15:19:20.153Z issue #23: Slow startup with many issues
+{"time":"2026-12-21T15:19:20.153Z","event":"triage.started","issue":"23"}
+{"time":"2026-12-21T15:19:20.474Z","event":"triage.done","issue":"23","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Startup slows significantly when many open issues are present, causing the first poll to take several seconds."}}
+{"time":"2026-12-21T15:19:20.887Z","event":"review.done","issue":"23","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Startup slows significantly when many open issues are present, causing the first poll to take several seconds."},"reason":"The triage accurately reflects the issue description and priority."}}
+{"time":"2026-12-21T15:19:21.806Z","event":"labels.posted","issue":"23","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-21T15:19:21.807Z","event":"issue.processed","issue":"23","totalProcessed":2}
+{"time":"2026-12-21T15:19:21.807Z","event":"poll.done","poll":1,"issues":24,"totalProcessed":2}

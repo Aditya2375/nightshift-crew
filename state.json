@@ -1,0 +1,56 @@
+{
+  "processed": {
+    "23": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Startup slows significantly when many open issues are present, causing the first poll to take several seconds."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Startup slows significantly when many open issues are present, causing the first poll to take several seconds."
+        },
+        "reason": "The triage accurately reflects the issue description and priority."
+      },
+      "appliedAt": "2026-12-21T15:19:21.806Z"
+    },
+    "24": {
+      "triage": {
+        "type": "feature",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "Add a --once flag to process current issues once and exit"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "feature",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "Add a --once flag to process current issues once and exit"
+        },
+        "reason": "The triage accurately captures the issue as a new feature, with a reasonable priority and correct summary."
+      },
+      "appliedAt": "2026-12-21T15:19:20.152Z"
+    }
+  },
+  "lastPollAt": "2026-12-21T15:19:17.596Z",
+  "startedAt": "2026-12-21T15:19:17.596Z",
+  "steps": [
+    {
+      "issue": "24",
+      "action": "processed",
+      "at": "2026-12-21T15:19:20.152Z"
+    },
+    {
+      "issue": "23",
+      "action": "processed",
+      "at": "2026-12-21T15:19:21.806Z"
+    }
+  ]
+}
