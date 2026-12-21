@@ -36,6 +36,17 @@ jobs:
         run: |
           git config user.name "Aditya Kulkarni"
           git config user.email "Aditya2375@users.noreply.github.com"
+      - name: Ensure labels exist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for label in "type:bug" "type:feature" "type:question" "type:docs" "priority:p0" "priority:p1" "priority:p2" "priority:p3" "nightshift:triaged" "nightshift:needs-review"; do
+            curl -s -o /dev/null -X POST \
+              -H "Authorization: Bearer $GITHUB_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -d "{\"name\":\"$label\",\"color\":\"ededed\"}" \
+              "https://api.github.com/repos/${{ github.repository }}/labels" || true
+          done
       - name: Start checkpoint loop
         run: |
           (
