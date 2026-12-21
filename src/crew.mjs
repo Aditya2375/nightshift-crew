@@ -84,6 +84,7 @@ async function processIssue(issue, ctx) {
 export async function runNightShift({
   durationMinutes = 60,
   pollSeconds = 30,
+  maxIssuesPerPoll = 2,
   repo,
   token,
   model,
@@ -123,8 +124,10 @@ export async function runNightShift({
       continue;
     }
 
+    let handledThisPoll = 0;
     for (const issue of issues) {
       if (Date.now() >= endAt) break;
+      if (handledThisPoll >= Number(maxIssuesPerPoll)) break;
       const number = String(issue.number);
       if (state.processed[number]) continue;
 
@@ -132,6 +135,7 @@ export async function runNightShift({
         state.processed[number] = await processIssue(issue, { fetchImpl, token, repo, runTriage, runReview, logPath });
         state.steps.push({ issue: number, action: "processed", at: state.processed[number].appliedAt });
         processed++;
+        handledThisPoll++;
         // Save immediately after each issue so a crash resumes at the next unprocessed issue.
         saveState(statePath, state);
         appendLog(logPath, "issue.processed", { issue: number, totalProcessed: processed });
@@ -163,6 +167,7 @@ if (isMain) {
     await runNightShift({
       durationMinutes,
       pollSeconds,
+      maxIssuesPerPoll: Number(process.env.NIGHTSHIFT_MAX_ISSUES_PER_POLL || 2),
       repo: process.env.GITHUB_REPO,
       token: process.env.GITHUB_TOKEN,
       model: process.env.OMEGA_MODEL,
