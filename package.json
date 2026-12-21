@@ -1,0 +1,24 @@
+{
+  "name": "nightshift-crew",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A crew of two AI agents that triage GitHub issues overnight and never repeat work after a crash.",
+  "main": "src/crew.mjs",
+  "scripts": {
+    "start": "node src/crew.mjs",
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aditya2375/nightshift-crew.git"
+  },
+  "author": "Aditya Kulkarni",
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
