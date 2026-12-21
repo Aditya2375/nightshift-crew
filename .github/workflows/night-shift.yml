@@ -34,16 +34,16 @@ jobs:
       - run: npm install
       - name: Configure git identity
         run: |
-          git config user.name "Aditya Kulkarni"
-          git config user.email "Aditya2375@users.noreply.github.com"
+          git config user.name 'Aditya Kulkarni'
+          git config user.email 'Aditya2375@users.noreply.github.com'
       - name: Ensure labels exist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          for label in "type:bug" "type:feature" "type:question" "type:docs" "priority:p0" "priority:p1" "priority:p2" "priority:p3" "nightshift:triaged" "nightshift:needs-review"; do
+          for label in 'type:bug' 'type:feature' 'type:question' 'type:docs' 'priority:p0' 'priority:p1' 'priority:p2' 'priority:p3' 'nightshift:triaged' 'nightshift:needs-review'; do
             curl -s -o /dev/null -X POST \
-              -H "Authorization: Bearer $GITHUB_TOKEN" \
-              -H "Accept: application/vnd.github+json" \
+              -H 'Authorization: Bearer $GITHUB_TOKEN' \
+              -H 'Accept: application/vnd.github+json' \
               -d "{\"name\":\"$label\",\"color\":\"ededed\"}" \
               "https://api.github.com/repos/${{ github.repository }}/labels" || true
           done
@@ -53,11 +53,11 @@ jobs:
             while true; do
               sleep 300
               git add -A runs state.json 2>/dev/null || true
-              git commit -m "checkpoint: night shift state" 2>/dev/null || true
-              git push 2>/dev/null || true
+              git commit -m 'checkpoint: night shift state' 2>/dev/null || true
+              git push origin HEAD:main 2>/dev/null || true
             done
           ) &
-          echo "checkpoint loop started"
+          echo 'checkpoint loop started'
       - name: Run the crew unattended
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -70,10 +70,14 @@ jobs:
           STATE_PATH: state.json
           LOG_PATH: runs/night-shift.log
           REPORT_PATH: runs/morning-report.md
-        run: npm start
+        run: |
+          mkdir -p runs
+          touch runs/night-shift.log
+          tail -f runs/night-shift.log &
+          npm start
       - name: Commit the night's work
         if: always()
         run: |
           git add -A runs state.json || true
-          git commit -m "night shift: log and morning report" || true
-          git push || true
+          git commit -m 'night shift: log and morning report' || true
+          git push origin HEAD:main || true
