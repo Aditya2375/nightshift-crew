@@ -1,5 +1,43 @@
 {
   "processed": {
+    "15": {
+      "triage": {
+        "type": "question",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "How do I run only the reviewer agent without running the triage agent again?"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "question",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "How do I run only the reviewer agent without running the triage agent again?"
+        },
+        "reason": "The triage accurately reflects the issue's content and classification."
+      },
+      "appliedAt": "2026-12-21T15:39:40.998Z"
+    },
+    "16": {
+      "triage": {
+        "type": "feature",
+        "priority": "p3",
+        "duplicateOf": null,
+        "summary": "Add tests for report builder empty state and all-reviewed case."
+      },
+      "review": {
+        "approved": false,
+        "corrected": {
+          "type": "test",
+          "priority": "p3",
+          "duplicateOf": null,
+          "summary": "Add tests for report builder empty state and all-reviewed case."
+        },
+        "reason": "The type should be test rather than feature."
+      },
+      "appliedAt": "2026-12-21T15:39:38.729Z"
+    },
     "17": {
       "triage": {
         "type": "question",
@@ -153,7 +191,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:34:29.919Z",
+  "lastPollAt": "2026-12-21T15:39:34.851Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -195,6 +233,16 @@
       "issue": "17",
       "action": "processed",
       "at": "2026-12-21T15:34:34.846Z"
+    },
+    {
+      "issue": "16",
+      "action": "processed",
+      "at": "2026-12-21T15:39:38.729Z"
+    },
+    {
+      "issue": "15",
+      "action": "processed",
+      "at": "2026-12-21T15:39:40.998Z"
     }
   ]
 }

@@ -56,3 +56,17 @@
 {"time":"2026-12-21T15:34:34.846Z","event":"labels.posted","issue":"17","labels":["type:question","priority:p2","nightshift:triaged"]}
 {"time":"2026-12-21T15:34:34.847Z","event":"issue.processed","issue":"17","totalProcessed":8}
 {"time":"2026-12-21T15:34:34.847Z","event":"poll.done","poll":4,"issues":24,"totalProcessed":8}
+{"time":"2026-12-21T15:39:34.851Z","event":"poll.started","poll":5}
+2026-12-21T15:39:35.349Z issue #16: Add tests for the report builder
+{"time":"2026-12-21T15:39:35.350Z","event":"triage.started","issue":"16"}
+{"time":"2026-12-21T15:39:36.069Z","event":"triage.done","issue":"16","triage":{"type":"feature","priority":"p3","duplicateOf":null,"summary":"Add tests for report builder empty state and all-reviewed case."}}
+{"time":"2026-12-21T15:39:36.908Z","event":"review.done","issue":"16","review":{"approved":false,"corrected":{"type":"test","priority":"p3","duplicateOf":null,"summary":"Add tests for report builder empty state and all-reviewed case."},"reason":"The type should be test rather than feature."}}
+{"time":"2026-12-21T15:39:38.729Z","event":"labels.posted","issue":"16","labels":["type:test","priority:p3","nightshift:triaged","nightshift:needs-review"]}
+{"time":"2026-12-21T15:39:38.730Z","event":"issue.processed","issue":"16","totalProcessed":9}
+2026-12-21T15:39:38.730Z issue #15: How do I run only the reviewer agent?
+{"time":"2026-12-21T15:39:38.730Z","event":"triage.started","issue":"15"}
+{"time":"2026-12-21T15:39:39.124Z","event":"triage.done","issue":"15","triage":{"type":"question","priority":"p2","duplicateOf":null,"summary":"How do I run only the reviewer agent without running the triage agent again?"}}
+{"time":"2026-12-21T15:39:39.447Z","event":"review.done","issue":"15","review":{"approved":true,"corrected":{"type":"question","priority":"p2","duplicateOf":null,"summary":"How do I run only the reviewer agent without running the triage agent again?"},"reason":"The triage accurately reflects the issue's content and classification."}}
+{"time":"2026-12-21T15:39:40.998Z","event":"labels.posted","issue":"15","labels":["type:question","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T15:39:40.998Z","event":"issue.processed","issue":"15","totalProcessed":10}
+{"time":"2026-12-21T15:39:40.998Z","event":"poll.done","poll":5,"issues":24,"totalProcessed":10}
