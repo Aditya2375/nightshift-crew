@@ -1,5 +1,43 @@
 {
   "processed": {
+    "11": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Login fails in Safari 17.2, similar to the previously reported Safari login issue."
+      },
+      "review": {
+        "approved": false,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": "#12345",
+          "summary": "Login fails in Safari 17.2, duplicate of the previously reported Safari login issue."
+        },
+        "reason": "The issue duplicates an earlier Safari login bug, so duplicateOf should reference that issue."
+      },
+      "appliedAt": "2026-12-21T15:49:50.478Z"
+    },
+    "12": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Crew crashes on 429 response; should retry with backoff."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Crew crashes on 429 response; should retry with backoff."
+        },
+        "reason": "Triage matches issue and is appropriate."
+      },
+      "appliedAt": "2026-12-21T15:49:47.841Z"
+    },
     "13": {
       "triage": {
         "type": "feature",
@@ -229,7 +267,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:44:41.003Z",
+  "lastPollAt": "2026-12-21T15:49:45.311Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -291,6 +329,16 @@
       "issue": "13",
       "action": "processed",
       "at": "2026-12-21T15:44:45.306Z"
+    },
+    {
+      "issue": "12",
+      "action": "processed",
+      "at": "2026-12-21T15:49:47.841Z"
+    },
+    {
+      "issue": "11",
+      "action": "processed",
+      "at": "2026-12-21T15:49:50.478Z"
     }
   ]
 }

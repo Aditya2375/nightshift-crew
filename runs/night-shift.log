@@ -84,3 +84,17 @@
 {"time":"2026-12-21T15:44:45.306Z","event":"labels.posted","issue":"13","labels":["type:feature","priority:p2","nightshift:triaged"]}
 {"time":"2026-12-21T15:44:45.307Z","event":"issue.processed","issue":"13","totalProcessed":12}
 {"time":"2026-12-21T15:44:45.307Z","event":"poll.done","poll":6,"issues":24,"totalProcessed":12}
+{"time":"2026-12-21T15:49:45.311Z","event":"poll.started","poll":7}
+2026-12-21T15:49:45.828Z issue #12: Rate limit errors should back off
+{"time":"2026-12-21T15:49:45.828Z","event":"triage.started","issue":"12"}
+{"time":"2026-12-21T15:49:46.362Z","event":"triage.done","issue":"12","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Crew crashes on 429 response; should retry with backoff."}}
+{"time":"2026-12-21T15:49:46.674Z","event":"review.done","issue":"12","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Crew crashes on 429 response; should retry with backoff."},"reason":"Triage matches issue and is appropriate."}}
+{"time":"2026-12-21T15:49:47.841Z","event":"labels.posted","issue":"12","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-21T15:49:47.842Z","event":"issue.processed","issue":"12","totalProcessed":13}
+2026-12-21T15:49:47.842Z issue #11: Login broken in Safari 17.2 as well
+{"time":"2026-12-21T15:49:47.842Z","event":"triage.started","issue":"11"}
+{"time":"2026-12-21T15:49:48.228Z","event":"triage.done","issue":"11","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Login fails in Safari 17.2, similar to the previously reported Safari login issue."}}
+{"time":"2026-12-21T15:49:49.235Z","event":"review.done","issue":"11","review":{"approved":false,"corrected":{"type":"bug","priority":"p0","duplicateOf":"#12345","summary":"Login fails in Safari 17.2, duplicate of the previously reported Safari login issue."},"reason":"The issue duplicates an earlier Safari login bug, so duplicateOf should reference that issue."}}
+{"time":"2026-12-21T15:49:50.477Z","event":"labels.posted","issue":"11","labels":["type:bug","priority:p0","nightshift:triaged","nightshift:needs-review"]}
+{"time":"2026-12-21T15:49:50.478Z","event":"issue.processed","issue":"11","totalProcessed":14}
+{"time":"2026-12-21T15:49:50.478Z","event":"poll.done","poll":7,"issues":24,"totalProcessed":14}
