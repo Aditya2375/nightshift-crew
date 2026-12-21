@@ -1,11 +1,19 @@
+# Dependencies
 node_modules/
+
+# Local secrets
 .env
 .env.local
-*.log
-state.json
-state.json.tmp.*
-runs/
+
+# Build output and coverage reports
 dist/
 coverage/
+
+# Editor and OS noise
 .DS_Store
+
+# Temporary files only. The night shift log (runs/) and its state file
+# (state.json) are committed on purpose: the log is the evidence of the run
+# and the state file is how a resumed run knows which issues it already did.
 npm-debug.log*
+state.json.tmp.*
