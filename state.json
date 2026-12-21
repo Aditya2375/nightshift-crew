@@ -1,5 +1,43 @@
 {
   "processed": {
+    "17": {
+      "triage": {
+        "type": "question",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "Does the project support Node 20?"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "question",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "Does the project support Node 20?"
+        },
+        "reason": "The triage accurately captures the issue."
+      },
+      "appliedAt": "2026-12-21T15:34:34.846Z"
+    },
+    "18": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Cancelling a job mid-issue causes partial results to be lost and the issue is retried from scratch on the next run."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Cancelling a job mid-issue causes partial results to be lost and the issue is retried from scratch on the next run."
+        },
+        "reason": "The triage correctly captures the issue type, priority, and summary with no duplicate indicated."
+      },
+      "appliedAt": "2026-12-21T15:34:33.161Z"
+    },
     "19": {
       "triage": {
         "type": "feature",
@@ -115,7 +153,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:29:25.880Z",
+  "lastPollAt": "2026-12-21T15:34:29.919Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -147,6 +185,16 @@
       "issue": "19",
       "action": "processed",
       "at": "2026-12-21T15:29:29.915Z"
+    },
+    {
+      "issue": "18",
+      "action": "processed",
+      "at": "2026-12-21T15:34:33.161Z"
+    },
+    {
+      "issue": "17",
+      "action": "processed",
+      "at": "2026-12-21T15:34:34.846Z"
     }
   ]
 }

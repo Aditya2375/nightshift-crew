@@ -42,3 +42,17 @@
 {"time":"2026-12-21T15:29:29.915Z","event":"labels.posted","issue":"19","labels":["type:feature","priority:p2","nightshift:triaged"]}
 {"time":"2026-12-21T15:29:29.915Z","event":"issue.processed","issue":"19","totalProcessed":6}
 {"time":"2026-12-21T15:29:29.915Z","event":"poll.done","poll":3,"issues":24,"totalProcessed":6}
+{"time":"2026-12-21T15:34:29.919Z","event":"poll.started","poll":4}
+2026-12-21T15:34:30.382Z issue #18: Crash on SIGTERM loses the last issue
+{"time":"2026-12-21T15:34:30.382Z","event":"triage.started","issue":"18"}
+{"time":"2026-12-21T15:34:30.875Z","event":"triage.done","issue":"18","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Cancelling a job mid-issue causes partial results to be lost and the issue is retried from scratch on the next run."}}
+{"time":"2026-12-21T15:34:31.293Z","event":"review.done","issue":"18","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Cancelling a job mid-issue causes partial results to be lost and the issue is retried from scratch on the next run."},"reason":"The triage correctly captures the issue type, priority, and summary with no duplicate indicated."}}
+{"time":"2026-12-21T15:34:33.161Z","event":"labels.posted","issue":"18","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-21T15:34:33.161Z","event":"issue.processed","issue":"18","totalProcessed":7}
+2026-12-21T15:34:33.161Z issue #17: Does this work on Node 20?
+{"time":"2026-12-21T15:34:33.161Z","event":"triage.started","issue":"17"}
+{"time":"2026-12-21T15:34:33.530Z","event":"triage.done","issue":"17","triage":{"type":"question","priority":"p2","duplicateOf":null,"summary":"Does the project support Node 20?"}}
+{"time":"2026-12-21T15:34:33.872Z","event":"review.done","issue":"17","review":{"approved":true,"corrected":{"type":"question","priority":"p2","duplicateOf":null,"summary":"Does the project support Node 20?"},"reason":"The triage accurately captures the issue."}}
+{"time":"2026-12-21T15:34:34.846Z","event":"labels.posted","issue":"17","labels":["type:question","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T15:34:34.847Z","event":"issue.processed","issue":"17","totalProcessed":8}
+{"time":"2026-12-21T15:34:34.847Z","event":"poll.done","poll":4,"issues":24,"totalProcessed":8}
