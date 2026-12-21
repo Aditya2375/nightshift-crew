@@ -1,5 +1,43 @@
 {
   "processed": {
+    "19": {
+      "triage": {
+        "type": "feature",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "Add a metrics endpoint for scraping triaged issue counts per night."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "feature",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "Add a metrics endpoint for scraping triaged issue counts per night."
+        },
+        "reason": "The triage correctly identifies the request as a feature with appropriate priority and summary matching the issue."
+      },
+      "appliedAt": "2026-12-21T15:29:29.915Z"
+    },
+    "20": {
+      "triage": {
+        "type": "bug",
+        "priority": "p1",
+        "duplicateOf": null,
+        "summary": "Add clear error handling for invalid token to fail fast instead of deep loop error"
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p1",
+          "duplicateOf": null,
+          "summary": "Add clear error handling for invalid token to fail fast instead of deep loop error"
+        },
+        "reason": "The triage is accurate and consistent with the issue."
+      },
+      "appliedAt": "2026-12-21T15:29:28.140Z"
+    },
     "21": {
       "triage": {
         "type": "bug",
@@ -77,7 +115,7 @@
       "appliedAt": "2026-12-21T15:19:20.152Z"
     }
   },
-  "lastPollAt": "2026-12-21T15:24:21.811Z",
+  "lastPollAt": "2026-12-21T15:29:25.880Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -99,6 +137,16 @@
       "issue": "21",
       "action": "processed",
       "at": "2026-12-21T15:24:25.878Z"
+    },
+    {
+      "issue": "20",
+      "action": "processed",
+      "at": "2026-12-21T15:29:28.140Z"
+    },
+    {
+      "issue": "19",
+      "action": "processed",
+      "at": "2026-12-21T15:29:29.915Z"
     }
   ]
 }

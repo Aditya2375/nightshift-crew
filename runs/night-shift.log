@@ -28,3 +28,17 @@
 {"time":"2026-12-21T15:24:25.878Z","event":"labels.posted","issue":"21","labels":["type:bug","priority:p0","nightshift:triaged"]}
 {"time":"2026-12-21T15:24:25.879Z","event":"issue.processed","issue":"21","totalProcessed":4}
 {"time":"2026-12-21T15:24:25.879Z","event":"poll.done","poll":2,"issues":24,"totalProcessed":4}
+{"time":"2026-12-21T15:29:25.880Z","event":"poll.started","poll":3}
+2026-12-21T15:29:26.268Z issue #20: Better error when the token is invalid
+{"time":"2026-12-21T15:29:26.268Z","event":"triage.started","issue":"20"}
+{"time":"2026-12-21T15:29:26.604Z","event":"triage.done","issue":"20","triage":{"type":"bug","priority":"p1","duplicateOf":null,"summary":"Add clear error handling for invalid token to fail fast instead of deep loop error"}}
+{"time":"2026-12-21T15:29:27.074Z","event":"review.done","issue":"20","review":{"approved":true,"corrected":{"type":"bug","priority":"p1","duplicateOf":null,"summary":"Add clear error handling for invalid token to fail fast instead of deep loop error"},"reason":"The triage is accurate and consistent with the issue."}}
+{"time":"2026-12-21T15:29:28.140Z","event":"labels.posted","issue":"20","labels":["type:bug","priority:p1","nightshift:triaged"]}
+{"time":"2026-12-21T15:29:28.141Z","event":"issue.processed","issue":"20","totalProcessed":5}
+2026-12-21T15:29:28.141Z issue #19: Expose a metrics endpoint
+{"time":"2026-12-21T15:29:28.141Z","event":"triage.started","issue":"19"}
+{"time":"2026-12-21T15:29:28.478Z","event":"triage.done","issue":"19","triage":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add a metrics endpoint for scraping triaged issue counts per night."}}
+{"time":"2026-12-21T15:29:28.825Z","event":"review.done","issue":"19","review":{"approved":true,"corrected":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add a metrics endpoint for scraping triaged issue counts per night."},"reason":"The triage correctly identifies the request as a feature with appropriate priority and summary matching the issue."}}
+{"time":"2026-12-21T15:29:29.915Z","event":"labels.posted","issue":"19","labels":["type:feature","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-21T15:29:29.915Z","event":"issue.processed","issue":"19","totalProcessed":6}
+{"time":"2026-12-21T15:29:29.915Z","event":"poll.done","poll":3,"issues":24,"totalProcessed":6}
