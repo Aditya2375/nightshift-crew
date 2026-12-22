@@ -3,6 +3,12 @@
 A Node.js 22 crew of two AI agents that triage GitHub issues overnight and
 never repeat work after a crash.
 
+## Demo
+
+[`nightshift-demo.mp4`](nightshift-demo.mp4) is the two-minute demo: Tirion building
+this project, the two agents triaging real issues, the kill-and-resume test, and the
+SonarQube gate.
+
 ## What the agents do
 
 - **Triage agent** reads each open issue and returns strict JSON:
