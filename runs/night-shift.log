@@ -402,3 +402,5 @@
 {"time":"2026-12-22T22:19:24.907Z","event":"poll.done","poll":23,"issues":26,"totalProcessed":2}
 {"time":"2026-12-22T22:24:24.994Z","event":"poll.started","poll":24}
 {"time":"2026-12-22T22:24:25.539Z","event":"poll.done","poll":24,"issues":26,"totalProcessed":2}
+{"time":"2026-12-22T22:29:25.636Z","event":"poll.started","poll":25}
+{"time":"2026-12-22T22:29:26.202Z","event":"poll.done","poll":25,"issues":26,"totalProcessed":2}
