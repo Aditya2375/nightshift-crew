@@ -455,9 +455,47 @@
         "reason": "The triage accurately captures the issue as a new feature, with a reasonable priority and correct summary."
       },
       "appliedAt": "2026-12-21T15:19:20.152Z"
+    },
+    "25": {
+      "triage": {
+        "type": "bug",
+        "priority": "p0",
+        "duplicateOf": null,
+        "summary": "Report view goes blank when a filter matches no results."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "bug",
+          "priority": "p0",
+          "duplicateOf": null,
+          "summary": "Report view goes blank when a filter matches no results."
+        },
+        "reason": "The triage accurately captures the issue type, priority, and summary, and no duplicate was identified."
+      },
+      "appliedAt": "2026-12-22T20:29:11.403Z"
+    },
+    "26": {
+      "triage": {
+        "type": "feature",
+        "priority": "p2",
+        "duplicateOf": null,
+        "summary": "Add a --dry-run flag to preview label actions without applying them."
+      },
+      "review": {
+        "approved": true,
+        "corrected": {
+          "type": "feature",
+          "priority": "p2",
+          "duplicateOf": null,
+          "summary": "Add a --dry-run flag to preview label actions without applying them."
+        },
+        "reason": "The triage accurately reflects the issue as a feature request with appropriate priority."
+      },
+      "appliedAt": "2026-12-22T20:29:09.038Z"
     }
   },
-  "lastPollAt": "2026-12-21T23:18:08.146Z",
+  "lastPollAt": "2026-12-22T20:29:06.874Z",
   "startedAt": "2026-12-21T15:19:17.596Z",
   "steps": [
     {
@@ -579,6 +617,16 @@
       "issue": "1",
       "action": "processed",
       "at": "2026-12-21T16:15:12.735Z"
+    },
+    {
+      "issue": "26",
+      "action": "processed",
+      "at": "2026-12-22T20:29:09.038Z"
+    },
+    {
+      "issue": "25",
+      "action": "processed",
+      "at": "2026-12-22T20:29:11.403Z"
     }
   ]
 }

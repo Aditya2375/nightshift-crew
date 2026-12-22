@@ -340,3 +340,19 @@
 {"time":"2026-12-21T23:13:08.086Z","event":"poll.done","poll":70,"issues":24,"totalProcessed":0}
 2026-12-21T23:18:08.147Z Night shift ended. Processed 0 issue(s) across 70 poll(s). Report: runs/morning-report.md
 {"time":"2026-12-21T23:18:08.148Z","event":"shift.ended","processed":0,"polls":70,"reportPath":"runs/morning-report.md"}
+2026-12-22T20:29:06.873Z Night shift started for Aditya2375/nightshift-crew (350 minutes, poll every 300s)
+{"time":"2026-12-22T20:29:06.874Z","event":"shift.started","repo":"Aditya2375/nightshift-crew","durationMinutes":350,"pollSeconds":300,"startedAt":"2026-12-21T15:19:17.596Z"}
+{"time":"2026-12-22T20:29:06.874Z","event":"poll.started","poll":1}
+2026-12-22T20:29:07.467Z issue #26: Add a --dry-run flag so the crew can show what it would do
+{"time":"2026-12-22T20:29:07.467Z","event":"triage.started","issue":"26"}
+{"time":"2026-12-22T20:29:08.000Z","event":"triage.done","issue":"26","triage":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add a --dry-run flag to preview label actions without applying them."}}
+{"time":"2026-12-22T20:29:08.528Z","event":"review.done","issue":"26","review":{"approved":true,"corrected":{"type":"feature","priority":"p2","duplicateOf":null,"summary":"Add a --dry-run flag to preview label actions without applying them."},"reason":"The triage accurately reflects the issue as a feature request with appropriate priority."}}
+{"time":"2026-12-22T20:29:09.038Z","event":"labels.posted","issue":"26","labels":["type:feature","priority:p2","nightshift:triaged"]}
+{"time":"2026-12-22T20:29:09.039Z","event":"issue.processed","issue":"26","totalProcessed":1}
+2026-12-22T20:29:09.039Z issue #25: Report view goes blank when a filter matches nothing
+{"time":"2026-12-22T20:29:09.039Z","event":"triage.started","issue":"25"}
+{"time":"2026-12-22T20:29:09.453Z","event":"triage.done","issue":"25","triage":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Report view goes blank when a filter matches no results."}}
+{"time":"2026-12-22T20:29:10.550Z","event":"review.done","issue":"25","review":{"approved":true,"corrected":{"type":"bug","priority":"p0","duplicateOf":null,"summary":"Report view goes blank when a filter matches no results."},"reason":"The triage accurately captures the issue type, priority, and summary, and no duplicate was identified."}}
+{"time":"2026-12-22T20:29:11.403Z","event":"labels.posted","issue":"25","labels":["type:bug","priority:p0","nightshift:triaged"]}
+{"time":"2026-12-22T20:29:11.403Z","event":"issue.processed","issue":"25","totalProcessed":2}
+{"time":"2026-12-22T20:29:11.404Z","event":"poll.done","poll":1,"issues":26,"totalProcessed":2}
