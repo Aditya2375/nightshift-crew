@@ -356,3 +356,5 @@
 {"time":"2026-12-22T20:29:11.403Z","event":"labels.posted","issue":"25","labels":["type:bug","priority:p0","nightshift:triaged"]}
 {"time":"2026-12-22T20:29:11.403Z","event":"issue.processed","issue":"25","totalProcessed":2}
 {"time":"2026-12-22T20:29:11.404Z","event":"poll.done","poll":1,"issues":26,"totalProcessed":2}
+{"time":"2026-12-22T20:34:11.408Z","event":"poll.started","poll":2}
+{"time":"2026-12-22T20:34:11.950Z","event":"poll.done","poll":2,"issues":26,"totalProcessed":2}
