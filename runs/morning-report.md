@@ -1,15 +1,15 @@
 # Morning Report
 
-Generated: 2026-12-21T23:18:08.147Z
+Generated: 2026-12-23T02:19:54.240Z
 Started: 2026-12-21T15:19:17.596Z
-Last poll: 2026-12-21T23:18:08.146Z
-Issues triaged: 24
+Last poll: 2026-12-23T02:19:54.240Z
+Issues triaged: 26
 Issues needing review (not approved): 2
 
 ## By type
 
-- bug: 13
-- feature: 6
+- bug: 14
+- feature: 7
 - question: 3
 - docs: 2
 
@@ -17,8 +17,8 @@ Issues needing review (not approved): 2
 
 - p1: 3
 - p3: 6
-- p2: 7
-- p0: 8
+- p2: 8
+- p0: 9
 
 ## Per issue
 
@@ -70,3 +70,7 @@ Issues needing review (not approved): 2
   - review reason: The triage accurately reflects the issue description and priority.
 - #24 — type: `feature`, priority: `p2`, approved: `yes`, summary: Add a --once flag to process current issues once and exit
   - review reason: The triage accurately captures the issue as a new feature, with a reasonable priority and correct summary.
+- #25 — type: `bug`, priority: `p0`, approved: `yes`, summary: Report view goes blank when a filter matches no results.
+  - review reason: The triage accurately captures the issue type, priority, and summary, and no duplicate was identified.
+- #26 — type: `feature`, priority: `p2`, approved: `yes`, summary: Add a --dry-run flag to preview label actions without applying them.
+  - review reason: The triage accurately reflects the issue as a feature request with appropriate priority.
