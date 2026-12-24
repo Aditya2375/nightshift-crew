@@ -640,3 +640,7 @@
 {"time":"2026-12-24T01:49:34.258Z","event":"poll.done","poll":70,"issues":26,"totalProcessed":0}
 2026-12-24T01:54:34.306Z Night shift ended. Processed 0 issue(s) across 70 poll(s). Report: runs/morning-report.md
 {"time":"2026-12-24T01:54:34.306Z","event":"shift.ended","processed":0,"polls":70,"reportPath":"runs/morning-report.md"}
+2026-12-24T20:06:27.260Z Night shift started for Aditya2375/nightshift-crew (350 minutes, poll every 300s)
+{"time":"2026-12-24T20:06:27.260Z","event":"shift.started","repo":"Aditya2375/nightshift-crew","durationMinutes":350,"pollSeconds":300,"startedAt":"2026-12-21T15:19:17.596Z"}
+{"time":"2026-12-24T20:06:27.260Z","event":"poll.started","poll":1}
+{"time":"2026-12-24T20:06:27.784Z","event":"poll.done","poll":1,"issues":26,"totalProcessed":0}
