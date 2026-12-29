@@ -1220,3 +1220,5 @@
 {"time":"2026-12-28T23:54:39.746Z","event":"shift.started","repo":"Aditya2375/nightshift-crew","durationMinutes":350,"pollSeconds":300,"startedAt":"2026-12-21T15:19:17.596Z"}
 {"time":"2026-12-28T23:54:39.746Z","event":"poll.started","poll":1}
 {"time":"2026-12-28T23:54:40.227Z","event":"poll.done","poll":1,"issues":26,"totalProcessed":0}
+{"time":"2026-12-28T23:59:40.322Z","event":"poll.started","poll":2}
+{"time":"2026-12-28T23:59:40.771Z","event":"poll.done","poll":2,"issues":26,"totalProcessed":0}
