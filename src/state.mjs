@@ -15,6 +15,10 @@ export function defaultState() {
 export function loadState(path) {
   try {
     const text = readFileSync(path, "utf8");
+    // A newly-created state file can be empty after an interrupted setup.
+    // Treat that case like a missing file so the crew can start fresh. Keep
+    // malformed non-empty JSON loud because it may contain recoverable state.
+    if (text.trim() === "") return defaultState();
     const parsed = JSON.parse(text);
     return {
       processed: parsed && typeof parsed.processed === "object" ? parsed.processed : {},
