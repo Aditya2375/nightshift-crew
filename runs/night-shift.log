@@ -1646,3 +1646,5 @@
 {"time":"2026-12-31T02:31:13.508Z","event":"poll.done","poll":69,"issues":26,"totalProcessed":0}
 {"time":"2026-12-31T02:36:13.592Z","event":"poll.started","poll":70}
 {"time":"2026-12-31T02:36:14.094Z","event":"poll.done","poll":70,"issues":26,"totalProcessed":0}
+2026-12-31T02:41:14.116Z Night shift ended. Processed 0 issue(s) across 70 poll(s). Report: runs/morning-report.md
+{"time":"2026-12-31T02:41:14.116Z","event":"shift.ended","processed":0,"polls":70,"reportPath":"runs/morning-report.md"}
