@@ -65,6 +65,21 @@ describe("state", () => {
       rmSync(dir, { recursive: true, force: true });
     }
   });
+
+  test("loadState starts fresh when state.json is empty", () => {
+    const dir = tmpDir();
+    const path = join(dir, "state.json");
+    try {
+      writeFileSync(path, "");
+      const state = loadState(path);
+      assert.deepEqual(state.processed, {});
+      assert.equal(state.lastPollAt, null);
+      assert.deepEqual(state.steps, []);
+      assert.ok(state.startedAt);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
 });
 
 describe("log", () => {
